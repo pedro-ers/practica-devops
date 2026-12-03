@@ -1,0 +1,9 @@
+{
+    "name": "practica-devops",
+    "version": "1.0.0",
+    "description": "Aplicacion Hola Mundo utilizando JavaScript y Docker",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js"
+    }
+}
